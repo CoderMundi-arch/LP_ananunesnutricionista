@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://codermundi-arch.github.io/LP_ananunesnutricionista/sitemap.xml

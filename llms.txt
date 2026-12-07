@@ -1,0 +1,20 @@
+# Ana Nunes Nutricionista
+
+> Site oficial da nutricionista Ana Nunes (CRN-5 27322), formada em Nutrição pela Universidade do Estado da Bahia (UNEB). Atendimento nutricional individualizado com foco em saúde da mulher e emagrecimento feminino, com abordagem baseada em ciência, metabolismo e saúde intestinal.
+
+## Informações profissionais
+- Nome: Ana Nunes
+- Profissão: Nutricionista
+- Registro: CRN-5 27322
+- Formação: Nutrição, Universidade do Estado da Bahia (UNEB)
+- Áreas de atuação: saúde da mulher, emagrecimento feminino, metabolismo, saúde intestinal
+- Abordagem: acompanhamento individualizado, baseado em ciência; sem restrições extremas e sem promessas de resultado
+- Contato: WhatsApp +55 71 99647-9525
+- Instagram: https://www.instagram.com/ana.nunesnutri/
+
+## Agendamento
+O site gera uma solicitação de agendamento (tipo de atendimento, data e horário de preferência, nome e telefone) e abre o WhatsApp da nutricionista com a mensagem pronta. O horário é uma preferência e depende da confirmação da Ana. Valores, formatos e disponibilidade são informados pelo WhatsApp.
+
+## Páginas
+- [Página inicial](https://codermundi-arch.github.io/LP_ananunesnutricionista/)
+- [Política de privacidade](https://codermundi-arch.github.io/LP_ananunesnutricionista/privacidade.html)
